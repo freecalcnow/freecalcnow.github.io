@@ -45,6 +45,9 @@
       params:function(lv){ return { ops:lv<=5?['+','-']:(lv<=12?['+','-','×']:['+','-','×','÷']),
         maxNum:10+lv*5, seconds:Math.max(20, 60-lv), questions:5+Math.min(10, lv) }; },
       label:function(lv){ var p=this.params(lv); return p.questions+' questions · '+p.seconds+'s'; } },
+    'unicorn-runner':{ total:20, name:'Unicorn Runner',
+      params:function(lv){ return { target:300+lv*150, speed:+(4.6+lv*0.35).toFixed(2) }; },
+      label:function(lv){ var p=this.params(lv); return 'Run '+p.target+'m · speed '+p.speed.toFixed(1)+'x'; } },
     'balloon-pop':{ total:20, name:'Balloon Pop',
       params:function(lv){ return { balloons:8+lv*2, seconds:Math.max(15, 45-lv), bad:Math.min(3+Math.floor(lv/4), 8) }; },
       label:function(lv){ var p=this.params(lv); return 'Pop '+p.balloons+' in '+p.seconds+'s'; } },
@@ -86,7 +89,7 @@
   function bar(gameId, opts){
     var host=document.getElementById('level-bar'); if(!host) return;
     var L=LEVELS[gameId]; if(!L) return;
-    var p=progress(gameId), lv=p.current, left=skips().left;
+    var p=progress(gameId), lv=p.current, left=skips().left, doneArr=doneList(gameId);
     var accent=(opts&&opts.accent)||'#0B1F3A';
     var html='<div style="background:#fff;border:2px solid '+accent+';border-radius:14px;padding:12px 14px;margin-bottom:12px">'
       +'<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">'
@@ -96,7 +99,7 @@
       +'<div style="height:10px;background:#e2e8f0;border-radius:6px;margin:10px 0 8px;overflow:hidden"><div style="height:100%;width:'+Math.round(p.done/p.total*100)+'%;background:linear-gradient(90deg,'+accent+',#F59E0B);border-radius:6px"></div></div>'
       +'<div style="display:flex;gap:6px;flex-wrap:wrap">';
     for(var i=1;i<=p.total;i++){
-      var done=p.done.indexOf(i)>=0, un=i<=p.unlocked;
+      var done=doneArr.indexOf(i)>=0, un=i<=p.unlocked;
       if(done) html+='<a href="?level='+i+'" style="min-width:30px;text-align:center;padding:4px 6px;border-radius:8px;background:#FEF3C7;color:#92400E;font-weight:800;text-decoration:none;font-size:13px" title="Replay level '+i+'">✓'+i+'</a>';
       else if(un) html+='<a href="?level='+i+'" style="min-width:30px;text-align:center;padding:4px 6px;border-radius:8px;background:'+accent+';color:#fff;font-weight:800;text-decoration:none;font-size:13px">▶'+i+'</a>';
       else html+='<span style="min-width:30px;text-align:center;padding:4px 6px;border-radius:8px;background:#f1f5f9;color:#94a3b8;font-weight:700;font-size:13px"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" style="vertical-align:-2px"><path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5Zm-3 7V7a3 3 0 1 1 6 0v2H9Z"/></svg>'+i+'</span>';
@@ -118,6 +121,14 @@
       else { sk.disabled=true; sk.textContent='No skips left today — come back tomorrow!'; }
     };
   }
+  /* Auto-render the level bar for games whose inline script ran before
+     this deferred file loaded (their bar() call was swallowed by try/catch).
+     Skips pages whose bar is already filled, so a game's own accent wins. */
+  function autoBar(){ var g=null; try{ g=document.body && document.body.getAttribute('data-fcn-game'); }catch(e){}
+    if(!g || !LEVELS[g]) return;
+    var host=document.getElementById('level-bar'); if(!host || host.innerHTML) return;
+    bar(g); }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',autoBar); else autoBar();
   window.FCN_LEVELS={ LEVELS:LEVELS, total:total, highest:highest, doneList:doneList,
     current:current, params:params, win:win, skip:skip, skipsLeft:function(){ return skips().left; },
     progress:progress, bar:bar };

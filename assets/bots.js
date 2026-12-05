@@ -186,7 +186,7 @@
   }
   function buildGames(){
     return '<div class="nav-sec nav-panel-only"><p class="nav-head"><span class="nav-ico" aria-hidden="true">'+svg('gamepad')+'</span>Games</p>'
-      + item('/games/','gamepad','Games','164 games')
+      + item('/games/','gamepad','Games','165 games')
       + item('/games/world/','dice','Games World','100 arcade games')
       + item('/daily-number/','calendar','Daily Number','New puzzle daily') + '</div>';
   }

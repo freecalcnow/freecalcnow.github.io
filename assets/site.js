@@ -872,7 +872,7 @@
    owner can see which build is live. */
 (function(){
   "use strict";
-  var VER="v9.8";
+  var VER="v9.9";
   function ready(fn){ if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",fn); else fn(); }
   function stampVersion(){
     try{
@@ -1133,7 +1133,7 @@
   }
   function buildGames(){
     return '<div class="nav-sec nav-panel-only"><p class="nav-head"><span class="nav-ico" aria-hidden="true">'+svg('gamepad')+'</span>Games</p>'
-      + item('/games/','gamepad','Games','164 games')
+      + item('/games/','gamepad','Games','165 games')
       + item('/games/world/','dice','Games World','100 arcade games')
       + item('/daily-number/','calendar','Daily Number','New puzzle daily') + '</div>';
   }

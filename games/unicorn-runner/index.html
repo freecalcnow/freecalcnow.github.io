@@ -1,0 +1,155 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Unicorn Runner - FreeCalcNow Games</title><meta name="description" content="Ride the rainbow unicorn — jump the rocks, catch the stars, and run as far as you can. Each level runs faster and farther. Free, no sign-up."><link rel="canonical" href="https://freecalcnow.github.io/games/unicorn-runner/">
+<meta property="og:title" content="Unicorn Runner - FreeCalcNow Games">
+<meta property="og:description" content="Ride the rainbow unicorn — jump the rocks, catch the stars, and run as far as you can. Each level runs faster and farther. Free, no sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://freecalcnow.github.io/games/unicorn-runner/">
+<meta property="og:site_name" content="FreeCalcNow">
+<meta property="og:image" content="https://freecalcnow.github.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#7C3AED"><link rel="manifest" href="/manifest.json"><link rel="icon" href="/favicon-v8.1.ico"><link rel="apple-touch-icon" href="/apple-touch-icon-v8.1.png"><script>try{var _s=JSON.parse(localStorage.getItem('fcn-settings-v1')||'{}');var _h=document.documentElement;var _m=_s.mode||'auto';if(_s.theme)_h.setAttribute('data-fcn-theme',_s.theme);if(_m==='dark'){_h.setAttribute('data-fcn-mode','dark');}else if(_m==='light'){_h.setAttribute('data-fcn-mode','light');}else if(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches){_h.classList.add('fcn-os-dark');}if(_s.font)_h.setAttribute('data-fcn-font',_s.font);if(_s.bg)_h.setAttribute('data-fcn-bg',_s.bg);if(_s.accent)_h.style.setProperty('--accent',_s.accent);}catch(e){}</script><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="FreeCalcNow"><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-3Y2FGRCKZZ"></script><script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-3Y2FGRCKZZ', {page_path: location.pathname});</script><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#F8FAFC;color:#0F172A}main{max-width:560px;margin:0 auto;padding:14px 14px 30px}h1{font-size:24px;margin:8px 0 4px}.how{color:#475569;margin:0 0 12px}.bar{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:8px 12px;margin-bottom:12px;font-weight:700}.bar span{color:#7C3AED}#game{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:16px;min-height:180px}#msg{min-height:24px;margin:10px 0;font-weight:600;color:#7C3AED}#q{font-size:26px;font-weight:800;text-align:center;margin:12px 0}.grid{display:grid;gap:8px}.btn{display:block;width:100%;padding:13px;font-size:17px;font-weight:700;border:0;border-radius:10px;background:#7C3AED;color:#fff;cursor:pointer;margin:6px 0}.btn.amber{background:#F59E0B;color:#0F172A}.btn.ghost{background:#e2e8f0;color:#0F172A}.opt{padding:13px;font-size:18px;font-weight:700;border:2px solid #e2e8f0;border-radius:10px;background:#fff;cursor:pointer}.opt:active{background:#FEF3C7}.tile{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;border:2px solid #e2e8f0;border-radius:10px;background:#fff;cursor:pointer;min-height:48px}input[type=text],input[type=number]{width:100%;padding:12px;font-size:18px;border:2px solid #cbd5e1;border-radius:10px;margin:6px 0}.row{display:flex;gap:8px}.row>*{flex:1}.small{font-size:13px;color:#64748b}.vars{margin-top:14px;font-size:13px}.vars a{display:inline-block;background:#fff;border:1px solid #cbd5e1;border-radius:20px;padding:5px 10px;margin:3px;text-decoration:none;color:#7C3AED;font-weight:600}footer{text-align:center;color:#64748b;font-size:13px;padding:16px}footer a{color:#7C3AED}.more{display:block;text-align:center;margin-top:14px;font-weight:700;color:#7C3AED}html[data-fcn-mode="dark"] body,html.fcn-os-dark body,body.theme-dark{background:#0f172a;color:#e2e8f0}html[data-fcn-mode="dark"] body #game,html.fcn-os-dark body #game,body.theme-dark #game,html[data-fcn-mode="dark"] body .bar,html.fcn-os-dark body .bar,body.theme-dark .bar{background:#1e293b;border-color:#334155;color:#e2e8f0}html[data-fcn-mode="dark"] body .opt,html.fcn-os-dark body .opt,body.theme-dark .opt,html[data-fcn-mode="dark"] body .tile,html.fcn-os-dark body .tile,body.theme-dark .tile{background:#1e293b;color:#e2e8f0;border-color:#334155}html[data-fcn-mode="dark"] body .how,html.fcn-os-dark body .how,body.theme-dark .how,html[data-fcn-mode="dark"] body .small,html.fcn-os-dark body .small,body.theme-dark .small{color:#94a3b8}html[data-fcn-mode="dark"] body .btn.ghost,html.fcn-os-dark body .btn.ghost,body.theme-dark .btn.ghost{background:#334155;color:#f1f5f9}html[data-fcn-mode="dark"] body input[type=text],html.fcn-os-dark body input[type=text],body.theme-dark input[type=text],html[data-fcn-mode="dark"] body input[type=number],html.fcn-os-dark body input[type=number],body.theme-dark input[type=number]{background:#0b1220;color:#e2e8f0;border-color:#334155}html[data-fcn-mode="dark"] body .vars a,html.fcn-os-dark body .vars a,body.theme-dark .vars a{background:#1e293b;color:#FCD34D;border-color:#334155}body.theme-neon{background:#0b1020;color:#fef3c7}body.theme-neon #game,body.theme-neon .bar{background:#131a2e;border-color:#f59e0b;color:#fef3c7}body.theme-neon .opt,body.theme-neon .tile{background:#131a2e;color:#fef3c7;border-color:#f59e0b}body.theme-neon .how,body.theme-neon .small{color:#fcd34d}body.theme-neon .btn{background:#f59e0b;color:#1c1005}body.theme-neon .btn.amber{background:#22d3ee;color:#082f49}body.theme-neon .btn.ghost{background:#334155;color:#fef3c7}body.theme-neon .vars a{background:#131a2e;color:#fcd34d;border-color:#f59e0b}@media (max-width:480px){main{padding:10px 8px 30px}#game{padding:12px}.tile{min-height:0}}</style><link rel="stylesheet" href="/assets/games-v8.css?v=9.9">
+</head><body data-fcn-game="unicorn-runner"><header class="game-head"><div class="gh-row"><a class="logo" href="/"><img src="/assets/logo-144.png" alt="" width="36" height="36"> <b>Free</b>CalcNow</a><button class="theme-btn" type="button" aria-label="Switch dark or light mode" title="Dark / light"><svg class="ic-moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg><svg class="ic-sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg></button><button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></g></svg></button><nav id="site-nav" aria-label="Main menu"><div class="menu-top"><a class="logo" href="/"><img src="/assets/logo-144.png" alt="" width="36" height="36"> <b>Free</b>CalcNow</a><button class="menu-close" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></g></svg></button></div><a href="/">Home</a><a href="/tools/">All tools</a><a href="/games/">Games</a><a href="/ask/">Ask</a><a href="/about/">About</a><a href="/favourites/">Favourites</a><a href="/settings/">Settings</a><a class="dl-btn nav-dl" href="/download/"><span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="vertical-align:-3px"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v10m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></g></svg> </span><span>Download app</span></a><p class="menu-browse">You can also <a href="/tools/">browse all 15,376 tools by category</a>.</p><button class="menu-share" type="button" data-share-game>Share FreeCalcNow</button></nav><a class="dl-btn" href="/download/"><span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="vertical-align:-3px"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v10m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></g></svg> </span><span>Download app</span></a></div></header>
+<script>(function(){function r(f){if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",f);else f();}r(function(){var b=document.querySelector(".game-head .menu-btn"),h=document.querySelector(".game-head");if(!b||!h)return;function s(o){h.classList.toggle("menu-open",o);document.body.classList.toggle("menu-open",o);b.setAttribute("aria-expanded",o?"true":"false");}b.addEventListener("click",function(){s(!h.classList.contains("menu-open"));});var c=h.querySelector(".menu-close");if(c)c.addEventListener("click",function(){s(false);});var sh=h.querySelector("[data-share-game]");if(sh)sh.addEventListener("click",function(){s(false);var u=location.href;if(navigator.share){navigator.share({title:document.title,text:"FreeCalcNow \u2014 free calculators & games",url:u}).catch(function(){});}else if(navigator.clipboard){navigator.clipboard.writeText(u).catch(function(){});}});document.addEventListener("click",function(e){if(h.classList.contains("menu-open")&&!h.contains(e.target))s(false);});document.addEventListener("keydown",function(e){if(e.key==="Escape")s(false);});var l=h.querySelectorAll("#site-nav a");for(var i=0;i<l.length;i++)l[i].addEventListener("click",function(){s(false);});});})();</script><script>(function(){var b=document.querySelector('.theme-btn');if(!b)return;function cur(){var m=document.documentElement.getAttribute('data-fcn-mode');if(m==='dark'||m==='light')return m;return (window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}function apply(m){var h=document.documentElement;h.setAttribute('data-fcn-mode',m);h.classList.remove('fcn-os-dark');try{var s=JSON.parse(localStorage.getItem('fcn-settings-v1')||'{}');s.mode=m;localStorage.setItem('fcn-settings-v1',JSON.stringify(s));}catch(e){}}b.addEventListener('click',function(){apply(cur()==='dark'?'light':'dark');});})();</script><main><h1>Unicorn Runner</h1><p class="how">Ride the rainbow unicorn — jump the rocks, catch the stars, and run as far as you can. Tap the sky or the big JUMP button to leap (tap again in the air for a double jump).</p><div class="bar"><span>Distance: <b id="score">0</b>m</span><span>Stars: <b id="stars">0</b></span><span>Best: <b id="best">0</b>m</span><span style="margin-left:auto" class="small" id="cfgLabel"></span></div><div id="level-bar"></div><div id="game"><canvas id="cv" width="720" height="300" style="width:100%;height:auto;display:block;border-radius:12px;touch-action:manipulation;cursor:pointer" aria-label="Unicorn Runner game area — tap to jump"></canvas><div style="display:flex;justify-content:space-between;margin-top:10px"><span class="small">Target: <b id="tgt">0</b>m</span><span class="small">Speed: <b id="spd">0</b></span><span class="small">Jumps left: <b id="jmps">2</b></span></div></div><div id="msg"></div><button class="btn" id="jumpBtn" style="min-height:56px;font-size:19px">JUMP</button><button class="btn amber" id="startBtn"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" style="vertical-align:-2px"><path fill="currentColor" d="M8 5v14l11-7z"/></svg> Start / New game</button><a class="more" href="/games/">← More games</a><button class="fcn-howto-btn" id="fcn-howto-btn" hidden>How to play</button>
+<section class="fcn-howto" id="fcn-howto" hidden><h2>How to play Unicorn Runner</h2><p>Your unicorn runs on its own — you only jump.</p><ol><li>Tap the sky or the JUMP button (or press Space) to jump. Tap again mid-air for a double jump.</li><li>Jump over rocks and thorn bushes. Touching one ends the run.</li><li>Catch gold stars for +25 points each. Reach the target distance to finish the level and unlock the next one.</li><li>Each level is faster and farther. Your best distance is saved on this device.</li></ol></section>
+<section class="fcn-players" data-fcn-players></section>
+</main><footer><a href="/">FreeCalcNow</a> — free calculators &amp; games. No sign-up, no ads covering play. · v9.9</footer><script src="/assets/levels.js?v=9.9" defer></script>
+<script src="/assets/favs.js?v=9.9" defer></script>
+<script>
+var best=0; try{best=parseInt(localStorage.getItem('fcn_best_unicorn-runner')||'0')||0}catch(e){}
+var P={target:450,speed:5};
+function initLevels(){ try{if(window.FCN_LEVELS){var _p=FCN_LEVELS.params('unicorn-runner'); if(_p&&_p.target)P=_p; FCN_LEVELS.bar('unicorn-runner',{accent:'#7C3AED'});}}catch(e){}
+  if(el('cfgLabel'))el('cfgLabel').textContent='L'+(window.FCN_LEVELS?FCN_LEVELS.current('unicorn-runner'):1)+' · '+P.target+'m';
+  if(el('tgt'))el('tgt').textContent=P.target;
+  if(el('spd'))el('spd').textContent=P.speed.toFixed(1)+'x'; }
+function el(id){return document.getElementById(id)}
+function msg(t){var m=el('msg'); if(m)m.innerHTML=t;}
+function setBest(n){ if(n>best){best=n; try{localStorage.setItem('fcn_best_unicorn-runner',String(best))}catch(e){}} var b=el('best'); if(b)b.textContent=best; }
+setBest(best);
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initLevels); else initLevels();
+var cv=el('cv'), ctx=cv.getContext('2d');
+var W=720,H=300,GROUND=252;
+var running=false, over=false, won=false, paused=false;
+var dist=0, stars=0, jumps=2, y=0, vy=0, frame=0, runPhase=0, spawnIn=90, nextStarIn=200;
+var obstacles=[], pickups=[], clouds=[{x:80,y:40,s:1},{x:360,y:26,s:0.7},{x:560,y:60,s:0.85}];
+function reset(){ dist=0; stars=0; jumps=2; y=0; vy=0; frame=0; spawnIn=90; nextStarIn=200; obstacles=[]; pickups=[]; over=false; won=false; updateHUD(); msg('Tap JUMP to leap over the rocks — catch the gold stars!'); draw(); }
+function updateHUD(){ el('score').textContent=Math.floor(dist/10); el('stars').textContent=stars; el('jmps').textContent=jumps; setBest(Math.floor(dist/10)); }
+function doJump(){ if(!running||over||paused)return; if(jumps>0){ vy=15.5; jumps--; updateHUD(); } }
+function star(x,y,r,c){ ctx.save(); ctx.translate(x,y); ctx.fillStyle=c; ctx.beginPath();
+  for(var i=0;i<8;i++){ var a=i*Math.PI/4-Math.PI/2, rr=(i%2===0)?r:r*0.42; ctx.lineTo(Math.cos(a)*rr,Math.sin(a)*rr); }
+  ctx.closePath(); ctx.fill(); ctx.restore(); }
+function drawUnicorn(x,gy,ph){
+  var bob=Math.sin(ph)*2;
+  ctx.save(); ctx.translate(x,gy+bob); ctx.scale(1.25,1.25); ctx.translate(0,6);
+  // tail (rainbow)
+  ctx.strokeStyle='#EC4899'; ctx.lineWidth=7; ctx.lineCap='round';
+  ctx.beginPath(); ctx.moveTo(-34,-26); ctx.quadraticCurveTo(-58,-22+Math.sin(ph*1.3)*5,-56,-2); ctx.stroke();
+  ctx.strokeStyle='#F59E0B'; ctx.beginPath(); ctx.moveTo(-34,-22); ctx.quadraticCurveTo(-52,-14,-50,4); ctx.stroke();
+  // legs (gallop)
+  ctx.strokeStyle='#E2E8F0'; ctx.lineWidth=7;
+  var l1=Math.sin(ph)*9, l2=Math.sin(ph+Math.PI)*9;
+  ctx.beginPath(); ctx.moveTo(-22,-8); ctx.lineTo(-22+l1,26); ctx.moveTo(-8,-8); ctx.lineTo(-8+l2,26); ctx.moveTo(8,-8); ctx.lineTo(8+l2,26); ctx.moveTo(22,-8); ctx.lineTo(22+l1,26); ctx.stroke();
+  ctx.strokeStyle='#475569'; ctx.lineWidth=7;
+  ctx.beginPath(); ctx.moveTo(-22+l1,22); ctx.lineTo(-22+l1,26); ctx.moveTo(22+l1,22); ctx.lineTo(22+l1,26); ctx.stroke();
+  // body
+  ctx.fillStyle='#FFFFFF'; ctx.strokeStyle='#CBD5E1'; ctx.lineWidth=2;
+  ctx.beginPath(); ctx.ellipse(0,-18,36,20,0,0,Math.PI*2); ctx.fill(); ctx.stroke();
+  // neck + head
+  ctx.beginPath(); ctx.moveTo(22,-30); ctx.quadraticCurveTo(38,-44,46,-40); ctx.quadraticCurveTo(56,-36,52,-24); ctx.quadraticCurveTo(44,-14,28,-12); ctx.closePath(); ctx.fill(); ctx.stroke();
+  // ear
+  ctx.beginPath(); ctx.moveTo(34,-42); ctx.lineTo(38,-54); ctx.lineTo(44,-42); ctx.closePath(); ctx.fillStyle='#FBCFE8'; ctx.fill(); ctx.stroke();
+  // horn (gold)
+  ctx.fillStyle='#F59E0B'; ctx.beginPath(); ctx.moveTo(46,-44); ctx.lineTo(58,-66); ctx.lineTo(54,-40); ctx.closePath(); ctx.fill();
+  // mane (rainbow stripes)
+  var mane=['#EC4899','#F59E0B','#22C55E','#3B82F6','#8B5CF6'];
+  for(var i=0;i<mane.length;i++){ ctx.strokeStyle=mane[i]; ctx.lineWidth=5; ctx.beginPath(); ctx.moveTo(26-i*2,-40+i*2); ctx.quadraticCurveTo(12,-34+i*3,6,-16+i*2); ctx.stroke(); }
+  // eye
+  ctx.fillStyle='#0F172A'; ctx.beginPath(); ctx.arc(46,-34,3,0,Math.PI*2); ctx.fill();
+  ctx.restore();
+}
+function drawRock(o){ ctx.fillStyle='#64748B'; ctx.strokeStyle='#475569'; ctx.lineWidth=2;
+  ctx.beginPath(); ctx.moveTo(o.x-16,GROUND); ctx.lineTo(o.x-10,GROUND-o.h); ctx.lineTo(o.x+2,GROUND-o.h-6); ctx.lineTo(o.x+14,GROUND-o.h+4); ctx.lineTo(o.x+18,GROUND); ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.fillStyle='#94A3B8'; ctx.beginPath(); ctx.moveTo(o.x-8,GROUND-o.h+6); ctx.lineTo(o.x+2,GROUND-o.h-2); ctx.lineTo(o.x+8,GROUND-o.h+4); ctx.closePath(); ctx.fill(); }
+function drawBush(o){ ctx.fillStyle='#4C1D95';
+  for(var i=0;i<5;i++){ var bx=o.x-18+i*9; ctx.beginPath(); ctx.moveTo(bx,GROUND); ctx.lineTo(bx+4,GROUND-o.h); ctx.lineTo(bx+9,GROUND); ctx.closePath(); ctx.fill(); }
+  ctx.fillStyle='#7C3AED'; ctx.beginPath(); ctx.arc(o.x,GROUND-6,7,0,Math.PI*2); ctx.fill(); }
+function draw(){
+  // sky
+  var sky=ctx.createLinearGradient(0,0,0,H); sky.addColorStop(0,'#DDD6FE'); sky.addColorStop(0.6,'#FDE68A'); sky.addColorStop(1,'#FBCFE8');
+  ctx.fillStyle=sky; ctx.fillRect(0,0,W,H);
+  // sun
+  ctx.fillStyle='#F59E0B'; ctx.beginPath(); ctx.arc(640,44,26,0,Math.PI*2); ctx.fill();
+  ctx.fillStyle='#FDE68A'; ctx.beginPath(); ctx.arc(640,44,18,0,Math.PI*2); ctx.fill();
+  // rainbow
+  var rb=['#EF4444','#F97316','#F59E0B','#22C55E','#3B82F6','#8B5CF6'];
+  for(var i=0;i<rb.length;i++){ ctx.strokeStyle=rb[i]; ctx.globalAlpha=0.55; ctx.lineWidth=9;
+    ctx.beginPath(); ctx.arc(360,300,150-i*9,Math.PI,Math.PI*2); ctx.stroke(); }
+  ctx.globalAlpha=1;
+  // clouds
+  ctx.fillStyle='rgba(255,255,255,0.9)';
+  clouds.forEach(function(c){ ctx.beginPath(); ctx.ellipse(c.x,c.y,34*c.s,14*c.s,0,0,Math.PI*2); ctx.ellipse(c.x+22*c.s,c.y+4,24*c.s,11*c.s,0,0,Math.PI*2); ctx.fill(); });
+  // hills
+  ctx.fillStyle='#A7F3D0'; ctx.beginPath(); ctx.moveTo(0,GROUND-40); ctx.quadraticCurveTo(180,GROUND-90,360,GROUND-40); ctx.quadraticCurveTo(540,GROUND-80,720,GROUND-40); ctx.lineTo(720,GROUND); ctx.lineTo(0,GROUND); ctx.closePath(); ctx.fill();
+  // ground
+  ctx.fillStyle='#86EFAC'; ctx.fillRect(0,GROUND,W,H-GROUND);
+  ctx.fillStyle='#4ADE80'; ctx.fillRect(0,GROUND,W,6);
+  ctx.fillStyle='#166534'; for(var gx=0;gx<W;gx+=36){ ctx.fillRect(gx+((frame*2)%36),GROUND+22,3,7); }
+  // stars (pickups)
+  pickups.forEach(function(s){ star(s.x,s.y,13,'#F59E0B'); ctx.strokeStyle='#B45309'; ctx.lineWidth=1.5; ctx.beginPath(); ctx.arc(s.x,s.y,13,0,Math.PI*2); ctx.stroke(); });
+  // obstacles
+  obstacles.forEach(function(o){ if(o.kind==='rock')drawRock(o); else drawBush(o); });
+  // unicorn
+  drawUnicorn(90,GROUND-y,runPhase);
+  if(!running&&!over){ ctx.fillStyle='rgba(15,23,42,0.75)'; ctx.font='bold 22px system-ui,sans-serif'; ctx.textAlign='center';
+    ctx.fillText('Press Start, then tap to jump!',360,120); ctx.textAlign='left'; }
+  if(over&&!won){ ctx.fillStyle='rgba(15,23,42,0.75)'; ctx.font='bold 22px system-ui,sans-serif'; ctx.textAlign='center';
+    ctx.fillText('Ouch! The run ended at '+Math.floor(dist/10)+'m.',360,110); ctx.textAlign='left'; }
+  if(won){ ctx.fillStyle='rgba(15,23,42,0.8)'; ctx.font='bold 22px system-ui,sans-serif'; ctx.textAlign='center';
+    ctx.fillText('Level complete! You ran '+P.target+'m.',360,110); ctx.textAlign='left'; }
+}
+function endRun(w){
+  running=false; over=true; won=!!w;
+  var d=Math.floor(dist/10); setBest(d);
+  if(w){ var wr=null; try{wr=FCN_LEVELS.win('unicorn-runner');}catch(e){}
+    msg('Level complete — you ran '+P.target+'m and caught '+stars+' stars!'+(wr&&wr.next?' <a href="?level='+wr.next+'" style="font-weight:800">Play level '+wr.next+' →</a>':'')); }
+  else msg('Crash! You ran '+d+'m and caught '+stars+' stars. Best: '+best+'m. Press Start to try again.');
+  draw();
+}
+function step(){
+  if(!running||paused)return;
+  frame++; runPhase+=0.28; dist+=P.speed;
+  clouds.forEach(function(c){ c.x-=0.4; if(c.x<-60)c.x=W+60; });
+  // physics
+  if(y>0||vy!==0){ vy-=0.9; y+=vy; if(y<=0){ y=0; vy=0; jumps=2; updateHUD(); } }
+  // spawn obstacles
+  spawnIn--;
+  if(spawnIn<=0){ var kind=Math.random()<0.55?'rock':'bush';
+    obstacles.push({x:W+30,kind:kind,h:kind==='rock'?34+Math.random()*14:26+Math.random()*8});
+    spawnIn=62+Math.random()*70-Math.min(28,P.speed*3); }
+  nextStarIn--;
+  if(nextStarIn<=0){ pickups.push({x:W+20,y:GROUND-70-Math.random()*70}); nextStarIn=260+Math.random()*260; }
+  var ux0=58,ux1=128,uy0=GROUND-y-52,uy1=GROUND-y+2;
+  obstacles.forEach(function(o){ o.x-=P.speed; });
+  obstacles=obstacles.filter(function(o){ return o.x>-40; });
+  pickups.forEach(function(s){ s.x-=P.speed; });
+  pickups=pickups.filter(function(s){ return s.x>-30; });
+  // star pickup
+  for(var i=pickups.length-1;i>=0;i--){ var s=pickups[i];
+    if(s.x>ux0-14&&s.x<ux1+14&&s.y>uy0-16&&s.y<uy1+16){ stars++; pickups.splice(i,1); updateHUD(); } }
+  // collision
+  for(var j=0;j<obstacles.length;j++){ var o=obstacles[j];
+    var ox0=o.x-18,ox1=o.x+18,oy0=GROUND-o.h-4;
+    if(ux1>ox0+6&&ux0<ox1-6&&uy1>oy0){ endRun(false); return; } }
+  updateHUD();
+  if(dist/10>=P.target){ endRun(true); return; }
+  draw();
+  requestAnimationFrame(step);
+}
+function start(){ reset(); running=true; msg('Run! Jump the rocks, catch the stars.'); requestAnimationFrame(step); }
+el('startBtn').onclick=start;
+el('jumpBtn').onclick=function(){ if(!running&&!over)start(); else doJump(); };
+cv.addEventListener('pointerdown',function(e){ e.preventDefault(); if(!running&&!over)start(); else doJump(); });
+document.addEventListener('keydown',function(e){ if(e.code==='Space'||e.code==='ArrowUp'){ e.preventDefault(); if(!running&&!over)start(); else doJump(); } });
+document.addEventListener('visibilitychange',function(){ paused=document.hidden; if(!paused&&running&&!over)requestAnimationFrame(step); });
+reset();
+</script>
+<script src="/assets/bots.js?v=9.9" defer></script>
+<script src="/assets/assistant.js?v=9.9" defer></script>
+</body></html>

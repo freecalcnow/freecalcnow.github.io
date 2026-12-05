@@ -8626,5 +8626,16 @@
     "variant": 5,
     "art": "world/assets/games/100.svg",
     "href": "/games/world/#game=simon-5"
+  },
+  {
+    "slug": "unicorn-runner",
+    "name": "Unicorn Runner",
+    "icon": "",
+    "blurb": "Ride the rainbow unicorn — jump the rocks, catch the stars, and run as far as you can. Each level runs faster and farther.",
+    "variations": [],
+    "source": "old",
+    "category": "Arcade",
+    "art": "assets/game-art/unicorn-runner.svg",
+    "href": "/games/unicorn-runner/"
   }
 ]
